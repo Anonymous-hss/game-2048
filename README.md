@@ -1,14 +1,14 @@
 # 2048 Game (Next.js + React + TypeScript)
 
-A clean, accessible implementation of 2048 using immutable, pure game logic and a modern React UI. Works great in the v0 preview and also supports local Next.js development.
+A clean, accessible implementation of 2048 using immutable, pure game logic and a modern React UI.
 
-## Quick Start (v0.app)
+## Quick Start
 
 - Open the preview to play immediately.
 - Change board size from the “Size” selector in the HUD or via URL: `?size=3..8` (default `4`).
 - Keyboard: Arrow keys to move, R to restart.
 - On-screen controls are available on mobile.
-- Best score is saved automatically (localStorage key: `v0-2048-best-score`).
+- Best score is saved automatically.
 - Win and Game Over states show an accessible modal with Continue/Restart options.
 
 ## Local Development (optional)
@@ -19,8 +19,6 @@ Requirements: Node 18+, pnpm or npm.
 - Dev: `pnpm dev` or `npm run dev`
 - Build: `pnpm build` or `npm run build`
 - Start: `pnpm start` or `npm start`
-
-Note: The v0 preview does not require these steps. Use them only if running locally.
 
 ## How to Play
 
@@ -91,11 +89,6 @@ Merging behavior:
 - Tailwind CSS v4 with design tokens (no hard-coded color literals).
 - Responsive layout with Flex/Grid and semantic spacing.
 - No gradients; uses a minimal 3–5 color palette via tokens.
-
-## Running Tests
-
-- In v0: open `scripts/game-tests.ts` and run the script to validate core logic (merging, spawns, win, canMove, init).
-- The script logs `[v0] All tests passed!` on success.
 
 ## Known Behaviors
 
